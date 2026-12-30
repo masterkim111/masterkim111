@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @masterkim111
-- 👀 I’m interested in reading newspapers, playing tennis
-- 🌱 I’m currently an undergraduate majoring in physics and ai semiconductor
-- 💞️ I’m looking to collaborate on solving algorithm problems.
+- 🌱 I’m currently an Ph.D student in physics
 - 📫 How to reach me --> 15kimhh2@gmail.com
 
 <!---
